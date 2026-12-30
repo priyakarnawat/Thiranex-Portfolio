@@ -1,133 +1,258 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Explore web development and software projects by Priya Karnawat, including CareWay, a hospital navigation and assistance system.">
-
+    <meta name="description" content="Explore Priya Karnawat's web development, personal finance, Android and educational website projects.">
     <meta name="author" content="Priya Karnawat">
-
-    <meta name="theme-color" content="#eaf3fb">
-
-    <title>My Projects | Priya Karnawat</title>
-
+    <meta name="theme-color" content="#f7efff">
+    <title>Projects | Priya Karnawat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <a href="#main-content" class="skip-link">
-        Skip to main content
-    </a>
+    <a class="skip-link" href="#main-content">Skip to content</a>
 
-    <header>
+    <aside class="sidebar">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">P</span>
+            <span>Priya<span class="brand-dot">.</span></span>
+        </a>
 
-        <nav aria-label="Main navigation">
+        <p class="sidebar-caption">PORTFOLIO</p>
 
-            <a href="index.html" aria-label="Priya Karnawat - Home">
-                Priya Karnawat.
-            </a>
-
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="skills.html">Skills</a></li>
-                <li><a href="projects.html" aria-current="page">Projects</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-
+        <nav class="side-nav" aria-label="Main navigation">
+            <a href="index.html"><span>⌂</span> Home</a>
+            <a href="about.html"><span>✳</span> About Me</a>
+            <a href="skills.html"><span>▦</span> Skills</a>
+            <a href="projects.html" class="active" aria-current="page"><span>✧</span> Projects</a>
+            <a href="contact.html"><span>✉</span> Contact</a>
         </nav>
 
-    </header>
+        <div class="sidebar-bottom">
+            <p>LET'S CONNECT</p>
+            <a href="mailto:karnawatpriya019@gmail.com">Email Me ↗</a>
 
-    <main id="main-content">
+            <div class="social-links">
+                <a href="https://github.com/priyakarnawat" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+                <a href="https://linkedin.com/in/priya-karnawat-74b097360" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+            </div>
+        </div>
+    </aside>
 
-        <section aria-labelledby="projects-heading">
+    <main id="main-content" class="page-content">
 
-            <h1 id="projects-heading">My Projects</h1>
+        <header class="page-header header-pink">
+            <p class="eyebrow">IDEAS TURNED INTO REALITY</p>
+            <h1>Things I've <span class="gradient-text">Built.</span></h1>
+            <p>A collection of projects where I explored technologies, solved problems and turned ideas into working applications.</p>
+            <div class="header-decoration">✧</div>
+        </header>
 
-            <p>
-                Here are some of the projects I have worked on
-                as part of my learning and development journey.
-            </p>
+        <section class="section-block">
 
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">FEATURED WORK</p>
+                    <h2>Development Projects</h2>
+                </div>
+                <span class="section-side-note">03 Main Projects</span>
+            </div>
+
+            <div class="project-list">
+
+                <article class="project-card project-featured">
+                    <div class="project-visual project-visual-purple">
+                        <span class="project-count">PROJECT 01</span>
+                        <div class="project-visual-icon">⌘</div>
+                        <span class="project-visual-title">IFixNear</span>
+                        <span class="project-visual-subtitle">LOCAL SERVICE PLATFORM</span>
+                    </div>
+
+                    <div class="project-details">
+                        <div class="project-heading-row">
+                            <span class="project-type">FULL-STACK WEB APPLICATION</span>
+                            <span class="pill pill-purple">FEATURED</span>
+                        </div>
+
+                        <h3>IFixNear – Local Service Request & Resolution Platform</h3>
+
+                        <p>
+                            A full-stack service management platform that enables
+                            customers to raise service requests and service
+                            providers to manage and resolve them.
+                        </p>
+
+                        <h4>What I worked on</h4>
+                        <ul class="project-points">
+                            <li>Developed RESTful APIs using Node.js and Express.js for authentication and service request management.</li>
+                            <li>Integrated MongoDB with Mongoose to store and manage user accounts and service request data.</li>
+                            <li>Implemented JWT-based authentication and role-based access control for Customer and Provider accounts.</li>
+                            <li>Designed a request lifecycle: Open → Accepted → In Progress → Completed, with validation and error handling.</li>
+                        </ul>
+
+                        <div class="project-tech">
+                            <span>MongoDB</span>
+                            <span>Express.js</span>
+                            <span>React.js</span>
+                            <span>Node.js</span>
+                            <span>JavaScript</span>
+                            <span>CSS</span>
+                        </div>
+
+                        <a class="project-link" href="https://github.com/priyakarnawat/FixNear" target="_blank" rel="noopener noreferrer">
+                            View on GitHub ↗
+                        </a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-visual project-visual-blue">
+                        <span class="project-count">PROJECT 02</span>
+                        <div class="project-visual-icon">₹</div>
+                        <span class="project-visual-title">MoneyMate</span>
+                        <span class="project-visual-subtitle">PERSONAL FINANCE MANAGER</span>
+                    </div>
+
+                    <div class="project-details">
+                        <span class="project-type">WEB APPLICATION</span>
+
+                        <h3>MoneyMate – Personal Finance Management</h3>
+
+                        <p>
+                            A personal finance management application designed
+                            to track income, expenses and monthly budgets through
+                            a centralized dashboard.
+                        </p>
+
+                        <h4>What I worked on</h4>
+                        <ul class="project-points">
+                            <li>Developed transaction management features to record and manage daily income and expense entries.</li>
+                            <li>Integrated Firebase Authentication and Cloud Firestore for user access and persistent storage of financial records.</li>
+                            <li>Created JavaScript-based calculations and dashboard summaries to monitor budget utilization, planned expenses and savings goals.</li>
+                        </ul>
+
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Firebase Authentication</span>
+                            <span>Cloud Firestore</span>
+                        </div>
+
+                        <div class="project-actions">
+                            <a class="project-link" href="https://github.com/priyakarnawat/MoneyMate" target="_blank" rel="noopener noreferrer">
+                                GitHub ↗
+                            </a>
+                            <a class="project-link secondary-link" href="https://moneymate-ff5e8.web.app" target="_blank" rel="noopener noreferrer">
+                                Live Website ↗
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-visual project-visual-peach">
+                        <span class="project-count">PROJECT 03</span>
+                        <div class="project-visual-icon">♡</div>
+                        <span class="project-visual-title">Alera</span>
+                        <span class="project-visual-subtitle">HEALTH & WELLNESS APP</span>
+                    </div>
+
+                    <div class="project-details">
+                        <span class="project-type">ANDROID APPLICATION</span>
+
+                        <h3>Alera – Health Monitoring Application</h3>
+
+                        <p>
+                            An Android-based health and wellness application
+                            combining multiple everyday health-monitoring
+                            features in one platform.
+                        </p>
+
+                        <h4>Features and contributions</h4>
+                        <ul class="project-points">
+                            <li>Worked on features for medicine tracking, BMI calculation, water intake logging, diet monitoring and activity history.</li>
+                            <li>Implemented medicine reminder functionality to help users organize their medication schedules.</li>
+                            <li>Included relaxation activities and motivational content to extend the application beyond basic health tracking.</li>
+                            <li>Organized application features around a user-friendly interface for everyday wellness activities.</li>
+                        </ul>
+
+                        <div class="project-tech">
+                            <span>Java</span>
+                            <span>Android Development</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
         </section>
 
-        <section aria-labelledby="careway-heading">
+        <section class="section-block">
 
-            <article>
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">TEAMWORK & CREATIVITY</p>
+                    <h2>Co-Curricular Project</h2>
+                </div>
+            </div>
 
-                <h2 id="careway-heading">
-                    CareWay – Hospital Navigation and Assistance System
-                </h2>
+            <article class="project-card project-team-card">
+                <div class="team-project-visual">
+                    <span class="project-count">TEAM PROJECT</span>
+                    <div class="team-project-symbol">✿</div>
+                    <h3>Little Steps,<br>Big Habits</h3>
+                    <span>LEARNING THROUGH PLAY</span>
+                </div>
 
-                <p>
-                    CareWay is a project designed to help patients
-                    and visitors navigate hospital facilities and
-                    access assistance more easily.
-                </p>
+                <div class="project-details">
+                    <span class="project-type">INTERACTIVE EDUCATIONAL WEBSITE</span>
 
-                <h3>My Contribution</h3>
+                    <h3>Little Steps, Big Habits</h3>
 
-                <p>
-                    I am part of the Intent Agent team, working
-                    on the logic that helps understand visitor
-                    requests and convert them into structured
-                    information for the application.
-                </p>
+                    <p>
+                        An interactive educational website designed to introduce
+                        toddlers to positive everyday habits through engaging
+                        digital learning experiences.
+                    </p>
 
-                <p>
-                    My work involves intent recognition,
-                    request normalization, validation,
-                    multilingual input handling and integration
-                    with the application's navigation workflow.
-                </p>
+                    <h4>My role and contributions</h4>
+                    <ul class="project-points">
+                        <li>Working as Team Leader, contributing to website development and AI-assisted content creation.</li>
+                        <li>Contributing to the structure and presentation of educational content.</li>
+                        <li>Working around three primary learning modules: Nature, Food Habits and Good Manners.</li>
+                        <li>Contributing to AI-assisted educational videos developed by the team and incorporated as visual learning resources.</li>
+                    </ul>
 
-                <h3>Technologies and Concepts</h3>
-
-                <ul>
-                    <li>JavaScript</li>
-                    <li>React</li>
-                    <li>Vite</li>
-                    <li>Intent Recognition</li>
-                    <li>Git and GitHub</li>
-                </ul>
-
+                    <div class="project-tech">
+                        <span>Website Development</span>
+                        <span>Educational Content</span>
+                        <span>AI-Assisted Videos</span>
+                        <span>Team Leadership</span>
+                    </div>
+                </div>
             </article>
 
         </section>
 
-        <section aria-labelledby="more-projects-heading">
-
-            <h2 id="more-projects-heading">
-                More Projects Coming Soon
-            </h2>
-
-            <p>
-                I am continuously exploring new technologies
-                and working on practical projects to improve
-                my development skills.
-            </p>
-
+        <section class="project-cta">
+            <p class="eyebrow">HAVE AN IDEA?</p>
+            <h2>Let's build something <span class="gradient-text">meaningful.</span></h2>
+            <p>I'm always interested in learning, collaborating and exploring new project ideas.</p>
+            <a href="contact.html" class="cta-link">Get in Touch ↗</a>
         </section>
+
+        <footer class="site-footer">
+            <span>© 2026 Priya Karnawat</span>
+            <span>Designed with curiosity and creativity.</span>
+        </footer>
 
     </main>
 
-    <footer>
-
-        <p>
-            &copy; 2026 Priya Karnawat. All rights reserved.
-        </p>
-
-        <p>
-            Designed and developed with a focus on accessibility.
-        </p>
-
-    </footer>
-
 </body>
-
 </html>
