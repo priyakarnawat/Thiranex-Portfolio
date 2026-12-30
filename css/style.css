@@ -1,0 +1,566 @@
+
+/* =================================
+   1. GLOBAL STYLES AND CSS VARIABLES
+================================= */
+
+:root {
+    color-scheme: light;
+
+    --background: #f4f7fc;
+    --surface: #ffffff;
+    --primary: #527da8;
+    --primary-light: #e6eff9;
+    --heading: #263f5c;
+    --text: #42546a;
+    --muted: #718096;
+    --border: #dce5ef;
+    --shadow: 0 8px 30px rgba(48, 75, 105, 0.08);
+    --radius: 16px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.7;
+    min-height: 100vh;
+}
+
+/* =================================
+   2. ACCESSIBILITY
+================================= */
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 15px;
+    z-index: 1000;
+    padding: 12px 20px;
+    background: var(--heading);
+    color: white;
+    border-radius: 8px;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #2866a0;
+    outline-offset: 4px;
+}
+
+/* =================================
+   3. HEADER AND NAVIGATION
+================================= */
+
+header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+nav > a {
+    color: var(--heading);
+    font-size: 25px;
+    font-weight: 750;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+nav ul a:hover,
+nav ul a[aria-current="page"] {
+    color: var(--primary);
+}
+
+/* =================================
+   4. MAIN CONTAINER
+================================= */
+
+main {
+    width: min(1100px, 90%);
+    margin: 65px auto;
+    min-height: 65vh;
+}
+
+section {
+    margin-bottom: 55px;
+}
+
+/* =================================
+   5. HOME PAGE HERO
+================================= */
+
+.hero {
+    min-height: 470px;
+    padding: 80px 9%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    border-radius: 24px;
+
+    background: linear-gradient(
+        125deg,
+        #e0ebf8,
+        #f4f8ff 60%,
+        #eaf2fb
+    );
+
+    box-shadow: var(--shadow);
+}
+
+.hero p:first-child {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 750;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 62px);
+    line-height: 1.15;
+    letter-spacing: -2px;
+    color: var(--heading);
+    margin-bottom: 12px;
+}
+
+.hero h2 {
+    font-size: clamp(22px, 3vw, 30px);
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+.hero a {
+    display: inline-block;
+    background: var(--primary);
+    color: white;
+    text-decoration: none;
+    padding: 12px 23px;
+    border-radius: 8px;
+    margin: 10px 10px 0 0;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.hero a:hover {
+    background: var(--heading);
+}
+
+/* =================================
+   6. HEADINGS AND TEXT
+================================= */
+
+h1 {
+    color: var(--heading);
+    font-size: clamp(32px, 4vw, 43px);
+    line-height: 1.2;
+    margin-bottom: 22px;
+    letter-spacing: -1px;
+}
+
+h2 {
+    color: var(--heading);
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: var(--primary);
+    font-size: 19px;
+    margin: 15px 0 10px;
+}
+
+p {
+    margin-bottom: 16px;
+}
+
+main > section > p {
+    max-width: 800px;
+}
+
+main a {
+    color: var(--primary);
+}
+
+ul {
+    padding-left: 23px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* =================================
+   7. CONTENT CARDS
+================================= */
+
+article {
+    background: var(--surface);
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 22px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+article:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 13px 35px rgba(48, 75, 105, 0.12);
+}
+
+/* =================================
+   8. ABOUT PAGE - EDUCATION GRID
+================================= */
+
+body:has(#education-heading)
+main > section:nth-of-type(2) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+body:has(#education-heading)
+main > section:nth-of-type(2) h2 {
+    grid-column: 1 / -1;
+}
+
+body:has(#education-heading)
+main > section:nth-of-type(2) article {
+    margin: 0;
+}
+
+/* =================================
+   9. SKILLS PAGE - CSS GRID
+================================= */
+
+body:has(#skills-heading)
+main > section:nth-of-type(n+2) {
+    background: var(--surface);
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+body:has(#skills-heading)
+main > section:nth-of-type(n+2) ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px 25px;
+    list-style: none;
+    padding: 0;
+}
+
+body:has(#skills-heading)
+main > section:nth-of-type(n+2) li {
+    background: var(--primary-light);
+    padding: 12px 16px;
+    border-radius: 8px;
+    color: var(--heading);
+    font-weight: 600;
+    margin: 0;
+}
+
+/* =================================
+   10. PROJECTS PAGE
+================================= */
+
+body:has(#projects-heading)
+main > section:nth-of-type(2) article {
+    border-left: 5px solid var(--primary);
+    padding: 35px;
+}
+
+body:has(#projects-heading)
+main > section:nth-of-type(2) ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 25px;
+}
+
+/* =================================
+   11. CONTACT FORM
+================================= */
+
+form {
+    max-width: 720px;
+    padding: 35px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+form div {
+    margin-bottom: 23px;
+}
+
+label {
+    display: block;
+    font-weight: 650;
+    color: var(--heading);
+    margin-bottom: 8px;
+}
+
+input,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 14px 16px;
+    font-family: inherit;
+    font-size: 16px;
+    color: var(--text);
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+}
+
+input:focus,
+textarea:focus {
+    border-color: var(--primary);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+button[type="submit"] {
+    background: var(--primary);
+    color: white;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background: var(--heading);
+}
+
+/* =================================
+   12. FOOTER
+================================= */
+
+footer {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 30px 20px;
+    text-align: center;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+/* =================================
+   13. TABLET RESPONSIVENESS
+================================= */
+
+@media (max-width: 900px) {
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    nav ul {
+        gap: 15px 20px;
+    }
+
+    main {
+        margin: 45px auto;
+    }
+
+    .hero {
+        padding: 60px 7%;
+    }
+
+    body:has(#skills-heading)
+    main > section:nth-of-type(n+2) ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* =================================
+   14. MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 17px 5%;
+    }
+
+    nav ul {
+        gap: 12px 16px;
+    }
+
+    nav ul a {
+        font-size: 13px;
+    }
+
+    main {
+        width: 90%;
+        margin: 35px auto;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 35px 23px;
+        border-radius: 16px;
+    }
+
+    .hero h1 {
+        font-size: 37px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    body:has(#education-heading)
+    main > section:nth-of-type(2) {
+        grid-template-columns: 1fr;
+    }
+
+    body:has(#education-heading)
+    main > section:nth-of-type(2) h2 {
+        grid-column: auto;
+    }
+
+    body:has(#skills-heading)
+    main > section:nth-of-type(n+2) ul {
+        grid-template-columns: 1fr;
+    }
+
+    body:has(#projects-heading)
+    main > section:nth-of-type(2) ul {
+        grid-template-columns: 1fr;
+    }
+
+    article,
+    form {
+        padding: 22px;
+    }
+
+}
+
+/* =================================
+   15. AUTOMATIC DARK MODE
+================================= */
+
+@media (prefers-color-scheme: dark) {
+
+    :root {
+        color-scheme: dark;
+
+        --background: #121e2d;
+        --surface: #1c2b3d;
+        --primary: #a3c7eb;
+        --primary-light: #293e55;
+        --heading: #e4effb;
+        --text: #d2deeb;
+        --muted: #b1c0d1;
+        --border: #34465a;
+        --shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .hero {
+        background: linear-gradient(
+            125deg,
+            #203a55,
+            #1c2b3d,
+            #293e55
+        );
+    }
+
+    .hero h1,
+    .hero h2,
+    .hero p,
+    .hero p:first-child {
+        color: var(--heading);
+    }
+
+}
+
+/* =================================
+   16. REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
